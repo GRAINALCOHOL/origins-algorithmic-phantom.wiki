@@ -1,12 +1,10 @@
-## Entity action types
-
-### Apply Random Status Effect
+## Apply Random Status Effect
 
 Randomly select a specified number of status effects and apply them
 
 Type ID: `oap:apply_random_status_effect`
 
-#### Fields
+### Fields
 
 |     Field     |   Type  | Default |              Description              |
 |:-------------:|:-------:|:-------:|:-------------------------------------:|
@@ -16,25 +14,24 @@ Type ID: `oap:apply_random_status_effect`
 | max_amplifier | Integer |   255   |           Maximum amplifier           |
 | min_amplifier | Integer |    0    |           Minimum amplifier           |
 
-#### Example
+## Modify Absorption
 
-```json
-
-```
-
-### Modify Absorption
+Modifies the amount of damage absorbed by an entity
 
 Type ID: `oap:modify_absorption`
 
-#### Fields
+### Fields
 
 |  Field |  Type  | Default |                                              Description                                             |
 |:------:|:------:|:-------:|:----------------------------------------------------------------------------------------------------:|
-|  mode  | String |    1    | Operation mode, illegal parameters will not be modified. Accepts `add`, `set`, `scale` or `multiply` |
-| amount |  Float |   600   |                                      The value to be calculated                                      |
+|  mode  | String |  `add`  | Operation mode, unknown parameters will not be modified. Accepts `add`, `set`, `scale` or `multiply` |
+| amount |  Float |    1    |                                      The value to be calculated                                      |
 
-#### Example
+## Modify Effect Amplifier
 
-```jaon
+Modify the amplifier of the specified status effect
 
-```
+Type ID: `oap:modify_effect_amplifier`
+
+### Fields
+
