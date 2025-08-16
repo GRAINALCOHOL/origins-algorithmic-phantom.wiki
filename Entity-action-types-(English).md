@@ -1,4 +1,4 @@
-## Apply Random Status Effect
+## ℹ️Apply Random Status Effect
 
 Randomly select a specified number of status effects and apply them
 
@@ -14,9 +14,9 @@ Type ID: `oap:apply_random_status_effect`
 | max_amplifier | Integer |   255   |           Maximum amplifier           |
 | min_amplifier | Integer |    0    |           Minimum amplifier           |
 
-## Modify Absorption
+## ℹ️Modify Absorption
 
-Modifies the amount of damage absorbed by an entity
+Modifies the amount of absorption by an entity
 
 Type ID: `oap:modify_absorption`
 
@@ -27,7 +27,7 @@ Type ID: `oap:modify_absorption`
 |  mode  | String |  `add`  | Operation mode, unknown parameters will not be modified. Accepts `add`, `set`, `scale` or `multiply` |
 | amount |  Float |    1    |                                      The value to be calculated                                      |
 
-## Modify Effect Amplifier
+## ℹ️Modify Effect Amplifier
 
 Modify the amplifier of the specified status effect
 
