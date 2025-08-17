@@ -6,14 +6,14 @@
 
 ---
 
-### 小调整
+### Misc context
 
 - enus
 - zhcn
 
 ---
 
-### ACP 系统
+### ACP context
 
 #### entity action types
 - enus
