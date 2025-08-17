@@ -16,11 +16,11 @@
 ### ACP 系统
 
 #### entity action types
-  - enus
-  - zhcn
+- enus
+- zhcn
 #### bientity action types
-  - enus
-  - zhcn
+- enus
+- zhcn
 
 ---
 
