@@ -8,11 +8,11 @@
 
 ### ACP 系统
 
-### [English](https://github.com/apace100/origins-fabric/wiki)
+### English
 - entity action types
 - bientity action types
 
-### [简体中文](https://github.com/apace100/origins-fabric/wiki)
+### 简体中文
 - entity action types
 - bientity action types
 
