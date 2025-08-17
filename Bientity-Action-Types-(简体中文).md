@@ -1,8 +1,4 @@
-### 🌐语言
-
-**| [English](https://github.com/GRAINALCOHOL/origins-algorithmic-phantom/wiki/Bientity-Action-Types-(English)) | >简体中文< |**
-
----
+# **🌐语言 : | [English](https://github.com/GRAINALCOHOL/origins-algorithmic-phantom/wiki/Bientity-Action-Types-(English)) | >简体中文< |**
 
 ### ℹ️基于属性造成伤害
 
