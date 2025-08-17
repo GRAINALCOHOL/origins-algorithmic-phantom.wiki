@@ -8,17 +8,19 @@
 
 ### 小调整
 
+- enus
+- zhcn
+
 ---
 
 ### ACP 系统
 
-### English
-entity action types
-bientity action types
-
-### 简体中文
-entity action types
-bientity action types
+- entity action types
+  - enus
+  - zhcn
+- bientity action types
+  - enus
+  - zhcn
 
 ---
 
