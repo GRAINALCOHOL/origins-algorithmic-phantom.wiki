@@ -1,4 +1,6 @@
-Home page
+OAP wiki
+
+[Home page](https://github.com/apace100/origins-fabric/wiki)
 
 [Origins wiki](https://github.com/apace100/origins-fabric/wiki)
 
