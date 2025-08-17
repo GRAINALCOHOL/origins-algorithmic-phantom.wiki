@@ -2,12 +2,13 @@ Home page
 
 ---
 
-- [简体中文](https://github.com/apace100/origins-fabric/wiki)
- - entity action types
- - bientity action types
 - [English](https://github.com/apace100/origins-fabric/wiki)
- - entity action types
- - bientity action types
+  - entity action types
+  - bientity action types
+
+- [简体中文](https://github.com/apace100/origins-fabric/wiki)
+  - entity action types
+  - bientity action types
 
 ---
 
