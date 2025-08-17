@@ -1,8 +1,8 @@
 ### Home page
 
-### [English](https://github.com/apace100/origins-fabric/wiki)
+#### [English](https://github.com/apace100/origins-fabric/wiki)
 
-### [简体中文](https://github.com/apace100/origins-fabric/wiki)
+#### [简体中文](https://github.com/apace100/origins-fabric/wiki)
 
 ---
 
