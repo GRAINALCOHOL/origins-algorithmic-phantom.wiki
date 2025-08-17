@@ -73,7 +73,7 @@
 
 |      字段       |   类型  |  默认值  |                             描述                             |
 |:---------------:|:-------:|:-------:|:-----------------------------------------------------------:|
-|      effect     |  标识符  |  `null`  |                将要修改的状态效果ID                         |
+|      effect     |  [标识符](https://origins.readthedocs.io/en/latest/types/data_types/identifier/)  |  `null`  |                将要修改的状态效果ID                         |
 |      mode       |  字符串  |  `add`  |  运算方式，接受`add`或`set`，未知参数不会修改效果倍率         |
 |     amount      |   整数  |    1    |             将要参与计算的数值                              |
 |   is_ambient    |  布尔值  | `false` |         修改状态效果是否来源于信标                          |
@@ -97,7 +97,7 @@
 
 |      字段       |   类型  |  默认值  |                             描述                             |
 |:---------------:|:-------:|:-------:|:-----------------------------------------------------------:|
-|      effect     |  标识符  |  `null` |               将要修改的状态效果ID                          |
+|      effect     |  [标识符](https://origins.readthedocs.io/en/latest/types/data_types/identifier/)  |  `null` |               将要修改的状态效果ID                          |
 |      mode       |  字符串  |  `add`  | 运算方式，接受`add`、`set`、`scale`或`multiply`             |
 |     amount      |  浮点数  |   0.0   |             将要参与计算的数值，以tick为单位                |
 |   is_ambient    |  布尔值  | `false` |         修改状态效果是否来源于信标                          |
@@ -116,8 +116,8 @@
 
 |  字段  |   类型   |  默认值  |                  描述                 |
 |:------:|:-------:|:-------:|:-------------------------------------:|
-| layer  |  标识符  |   必选   |  将要修改的起源所在的起源层ID          |
-| origin |  标识符  |   必选   |  将要修改的起源ID                     |
+| layer  |  [标识符](https://origins.readthedocs.io/en/latest/types/data_types/identifier/)  |   必选   |  将要修改的起源所在的起源层ID          |
+| origin |  [标识符](https://origins.readthedocs.io/en/latest/types/data_types/identifier/)  |   必选   |  将要修改的起源ID                     |
 
 ---
 
@@ -147,7 +147,7 @@
 
 |     字段     |   类型  |  默认值  |                  描述                 |
 |:------------:|:-------:|:-------:|:-------------------------------------:|
-| entity_type  |  标识符  |  `null`  |         将要生成的可驯服实体          |
+| entity_type  |  [标识符](https://origins.readthedocs.io/en/latest/types/data_types/identifier/)  |  `null`  |         将要生成的可驯服实体          |
 
 ---
 
@@ -201,8 +201,8 @@
 
 |        字段        |   类型   |  默认值  |                             描述                             |
 |:------------------:|:--------:|:-------:|:-----------------------------------------------------------:|
-|       power        |  标识符  |  `null`  |   需要操作的能力ID                                           |
-|       powers       | 标识符数组 |  `null`  |   需要操作的多个能力ID                                      |
+|       power        |  [标识符](https://origins.readthedocs.io/en/latest/types/data_types/identifier/)  |  `null`  |   需要操作的能力ID                                           |
+|       powers       | [标识符](https://origins.readthedocs.io/en/latest/types/data_types/identifier/)数组 |  `null`  |   需要操作的多个能力ID                                      |
 |        mode        |  字符串  | `start`  | 将所有目标倒计时能力切换至指定状态，接受`start`、`restart`、`stop`或`toggle` |
 | allow_toggle_restart |  布尔值  | `false`  | 当使用`toggle`模式时，是否允许自动重启已完成的倒计时          |
 
