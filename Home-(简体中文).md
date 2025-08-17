@@ -1,4 +1,4 @@
-# 🌐语言:  **| [English]() | >简体中文< |**
+# 🌐语言:  **| [English](https://github.com/GRAINALCOHOL/origins-algorithmic-phantom/wiki) | >简体中文< |**
 
 <br>
 
