@@ -8,22 +8,15 @@
 
 ### Misc context
 
-- enus
-- zhcn
-
 ---
 
 ### ACP context
 
 #### entity action types
-- enus
-- zhcn
 #### bientity action types
-- enus
-- zhcn
 
 ---
 
-Other Links
+### Other Links
 
 [Origins wiki](https://github.com/apace100/origins-fabric/wiki)
