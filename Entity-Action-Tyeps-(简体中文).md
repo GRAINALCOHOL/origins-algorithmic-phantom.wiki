@@ -1,8 +1,4 @@
-### 🌐语言
-
-**| [English](https://github.com/GRAINALCOHOL/origins-algorithmic-phantom/wiki/Entity-Action-Types-(English)) | >简体中文< |**
-
----
+# **🌐语言 : | [English](https://github.com/GRAINALCOHOL/origins-algorithmic-phantom/wiki/Entity-Action-Types-(English)) | >简体中文< |**
 
 ### ℹ️应用随机状态效果
 
