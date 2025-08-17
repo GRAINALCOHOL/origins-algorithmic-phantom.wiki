@@ -1,13 +1,16 @@
-OAP wiki
-
-[Home page](https://github.com/apace100/origins-fabric/wiki)
-
-[Origins wiki](https://github.com/apace100/origins-fabric/wiki)
+Home page
 
 ---
 
-Language
+- [简体中文](https://github.com/apace100/origins-fabric/wiki)
+ - entity action types
+ - bientity action types
+- [English](https://github.com/apace100/origins-fabric/wiki)
+ - entity action types
+ - bientity action types
 
-[简体中文](https://github.com/apace100/origins-fabric/wiki)
+---
 
-[English](https://github.com/apace100/origins-fabric/wiki)
+Other Links
+
+[Origins wiki](https://github.com/apace100/origins-fabric/wiki)
