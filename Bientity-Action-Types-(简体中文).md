@@ -1,6 +1,6 @@
 ### 🌐语言
 
-**| [English]() | >简体中文< |**
+**| [English](https://github.com/GRAINALCOHOL/origins-algorithmic-phantom/wiki/Bientity-Action-Types-(English)) | >简体中文< |**
 
 ---
 
