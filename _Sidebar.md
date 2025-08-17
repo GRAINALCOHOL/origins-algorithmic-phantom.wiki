@@ -8,8 +8,8 @@
 
 ### 小调整
 
-#### enus
-#### zhcn
+- enus
+- zhcn
 
 ---
 
