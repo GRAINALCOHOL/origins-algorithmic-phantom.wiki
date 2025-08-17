@@ -1,3 +1,9 @@
+### 🌐Language
+
+**| >English< | [简体中文]() |**
+
+---
+
 ## ℹ️Apply Random Status Effect
 
 Randomly select a specified number of status effects and apply them
