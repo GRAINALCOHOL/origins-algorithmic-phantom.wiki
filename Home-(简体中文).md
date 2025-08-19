@@ -4,11 +4,13 @@
 
 ## 💖欢迎来到“算法幻影”的维基百科！
 
+本WIKI中的每个页面顶部都可以选择不同的语言。
+
 “起源：算法幻影”是一个为基于起源的数据包或整合包创作者而生的模组。
 
 你可以使用此模组简化你的数据包逻辑，甚至更方便地实现更多功能。
 
-有想法但不知道该如何实现？想要兼容其它模组？➡️请[提交Issue](https://github.com/GRAINALCOHOL/origins-algorithmic-phantom/issues)或加入[QQ群](https://qm.qq.com/q/7dsHbosLRK)讨论。
+想要使本模组支持其它语言？有想法但不知道该如何实现？想要兼容其它模组？➡️请[提交Issue](https://github.com/GRAINALCOHOL/origins-algorithmic-phantom/issues)或加入[QQ群](https://qm.qq.com/q/7dsHbosLRK)讨论。
 
 ## 📌前置模组
 
