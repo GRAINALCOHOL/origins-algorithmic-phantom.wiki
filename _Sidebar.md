@@ -1,8 +1,8 @@
-## Home page
+# Home page
 
-#### [English](https://github.com/GRAINALCOHOL/origins-algorithmic-phantom/wiki/Home)
+### [English](https://github.com/GRAINALCOHOL/origins-algorithmic-phantom/wiki/Home)
 
-#### [简体中文](https://github.com/GRAINALCOHOL/origins-algorithmic-phantom/wiki/Home-(%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87))
+### [简体中文](https://github.com/GRAINALCOHOL/origins-algorithmic-phantom/wiki/Home-(%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87))
 
 ---
 
