@@ -6,11 +6,11 @@
 
 ---
 
-## Misc context
+# Misc context
 
 ---
 
-### entity action types
+# entity action types
 
 - english
 - 简体中文
