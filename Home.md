@@ -4,11 +4,13 @@
 
 ## 💖Welcome to the OAP Wiki!
 
+You can select a different language at the top of each page in this wiki.
+
 "Origins: Algorithmic Phantom" is a mod designed for Origins datapack and modpack creators.
 
 You can use this mod to simplify your datapack logic and implement more features with greater ease.
 
-Have ideas but don't know how to implement them? Want compatibility with other mods? ➡️Please [submit an Issue](https://github.com/GRAINALCOHOL/origins-algorithmic-phantom/issues) or join our [QQ group](https://qm.qq.com/q/7dsHbosLRK) for discussion.
+Want to make this mod support other languages? Have ideas but don't know how to implement them? Want compatibility with other mods? ➡️Please [submit an Issue](https://github.com/GRAINALCOHOL/origins-algorithmic-phantom/issues) or join our [QQ group](https://qm.qq.com/q/7dsHbosLRK) for discussion.
 
 ## 📌Dependencies
 
