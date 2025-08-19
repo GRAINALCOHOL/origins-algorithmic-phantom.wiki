@@ -6,16 +6,17 @@
 
 ---
 
-# Misc context
+# Action Types
 
----
+### Entity action type
 
-### entity action types
+### Bientity action type
 
-#### english
-#### 简体中文
+# Condition Types
 
-### bientity action types
+### Entity condition type
+
+### Bientity condition type
 
 ---
 
