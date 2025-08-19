@@ -10,10 +10,10 @@
 
 ---
 
-# entity action types
+### entity action types
 
-- english
-- 简体中文
+#### english
+#### 简体中文
 
 ### bientity action types
 
