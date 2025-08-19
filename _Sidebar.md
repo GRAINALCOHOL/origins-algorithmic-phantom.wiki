@@ -1,4 +1,4 @@
-### Home page
+## Home page
 
 #### [English](https://github.com/GRAINALCOHOL/origins-algorithmic-phantom/wiki/Home)
 
@@ -6,14 +6,16 @@
 
 ---
 
-### Misc context
+## Misc context
 
 ---
 
-### ACP context
+### entity action types
 
-#### entity action types
-#### bientity action types
+- english
+- 简体中文
+
+### bientity action types
 
 ---
 
