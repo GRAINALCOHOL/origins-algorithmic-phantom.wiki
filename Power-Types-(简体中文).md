@@ -1,4 +1,4 @@
-# 🌐语言：| [English](url) | > 简体中文 < |
+# 🌐语言：| [English](https://github.com/GRAINALCOHOL/origins-algorithmic-phantom/wiki/Power-Types-(English)) | > 简体中文 < |
 
 ### ℹ️倒计时系统
 
